@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, I'm GreenAnvil54 🐛
 
-<!--
-**GreenAnvil54/GreenAnvil54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · C & Linux
 
-Here are some ideas to get you started:
+**Languages:** Native Greek, fluent Arabic
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Rust & Linux` · `Rust & WebAssembly` · `Lua` · `JavaScript & Node.js` · `Python, Go & Rust` · `SQL` · `C++`
+
+**Things I'm into:** web performance, open source and self-hosting
+
+**Beyond code:** Enjoys language learning and kayaking. Always up for a good book recommendation.
+
+**About me:** CS student · C & Linux.
